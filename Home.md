@@ -1,6 +1,6 @@
 Bienvenidos al wiki de la malla curricular de Javascript, aquí podrás encontrar mucho más información del proceso creativo, formas de contribución y respuesta a la mayoría de preguntas de la malla.
 
-* [Guía de instalación](#guia-de-instalacion)
+* [Guía de instalación](#gu%C3%ADa-de-instalaci%C3%B3n)
 * [Contribuir con contenido](#contribuir-con-contenido)
 * [Reportes de errores (Conceptos, Gramática, etc)](#proofreading) 
 * [Extender la curricula](#expansion)
