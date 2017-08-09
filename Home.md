@@ -1,7 +1,7 @@
 Bienvenidos al wiki de la malla curricular de Javascript, aquí podrás encontrar mucho más información del proceso creativo, formas de contribución y respuesta a la mayoría de preguntas de la malla.
 
 * [Guía de instalación](#guia-de-instalacion)
-* [Contribuir con contenido](#contribuir)
+* [Contribuir con contenido](#contribuir-con-contenido)
 * [Reportes de errores (Conceptos, Gramática, etc)](#proofreading) 
 * [Extender la curricula](#expansion)
 * [i18n (Otros idiomas)](#i18n)
@@ -18,9 +18,9 @@ Cada curso debe tener una duración aprox. de 4 semanas. Los autores que diseñe
 
 Los cursos se dividen en 3 fases: prep (curso online de 1 mes), bootcamp (cursos blended part-time, 6 meses) y educación continua (cursos blended 7 horas por semana, 18 meses).
 
-Se te interesa contribuir produciendo material para un curso puedes llenar el siguiente formulario con tus datos y el tópico que te gustaría abordar.
+Se te interesa contribuir produciendo material para un curso puedes llenar el siguiente [formulario]() con tus datos y el tópico que te gustaría abordar.
 
-[link formulario]()
+Sigue más a detalle nuestra [guía de creación de contenido](https://github.com/Laboratoria/curricula-js/wiki/Creadores-de-contenido)
 
 ## Reporte de errores (Conceptos, Gramática, Redación, etc)
 
