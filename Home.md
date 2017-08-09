@@ -8,7 +8,9 @@ Bienvenidos al wiki de la malla curricular de Javascript, aquí podrás encontra
 
 ## Guía de instalación
 
-El primer paso para poder empezar con la curricula es descargar el material así como entender el proceso de creación de contenido, ejercicios, etc. Sigue nuestra guía de instalación [aqui]()
+El primer paso para poder empezar con la curricula es descargar el material así como entender el proceso de creación de contenido, ejercicios, etc. 
+
+Sigue nuestra guía de instalación [aqui]()
 
 ## Contribuir con contenido
 
@@ -20,7 +22,7 @@ Los cursos se dividen en 3 fases: prep (curso online de 1 mes), bootcamp (cursos
 
 Se te interesa contribuir produciendo material para un curso puedes llenar el siguiente [formulario]() con tus datos y el tópico que te gustaría abordar.
 
-Sigue más a detalle nuestra [guía de creación de contenido](https://github.com/Laboratoria/curricula-js/wiki/Creadores-de-contenido)
+Sigue nuestra [guía de creación de contenido](https://github.com/Laboratoria/curricula-js/wiki/Creadores-de-contenido)
 
 ## Reporte de errores (Conceptos, Gramática, Redación, etc)
 
