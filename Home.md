@@ -10,7 +10,7 @@ Bienvenidos al wiki de la malla curricular de Javascript, aquí podrás encontra
 
 El primer paso para poder empezar con la curricula es descargar el material así como entender el proceso de creación de contenido, ejercicios, etc. 
 
-Sigue nuestra guía de instalación [aqui]()
+Sigue nuestra [guía de instalación]()
 
 ## Contribuir con contenido
 
