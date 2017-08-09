@@ -26,7 +26,9 @@ Sigue nuestra [guía de creación de contenido](https://github.com/Laboratoria/c
 
 ## Reporte de errores (Conceptos, Gramática, Redación, etc)
 
-Producir contenido de calidad es uno de lo pilares que nos motiva en Laboratoria, por lo que si encuentras algún concepto que podríamos mejorar, algo que podría estar mejor redactado puedes seguir la [siguiente guía para contribuir con tu corrección]().
+Producir contenido de calidad es uno de lo pilares que nos motiva en Laboratoria, por lo que si encuentras algún concepto que podríamos mejorar, cambio de redacción, etc 
+
+Sigue nuestra [guía para reportar errores]().
 
 ## Extender la curricula
 
