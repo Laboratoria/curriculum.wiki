@@ -21,17 +21,30 @@ Para esto hay dos opciones:
 
 2. Usar el linter directamente sobre los archivos o carpetas que te interesen.
 
+   Opcionalmente puedes instalar el linter globalmente para tener el comando
+   `mdlint` en tu `PATH`. Alternativamente puedes usar el ejecutable instalado
+   como dependencia del repo (cuando hiciste `npm install`), pero tendrás que
+   usar `./node_modules/.bin/mdlint` en vez de simplemente `mdlint`.
+
    ```sh
+   # instala `Laboratoria/mdlint` globalmente
    npm install -g Laboratoria/mdlint
    ```
 
    ```sh
+   # ejecuta linter para archivo README.md
    mdlint README.md
-   ...
+   # ejecuta linter para archivo en subdirectorio
    mdlint 09-paradigms/README.md
-   ...
+   # ejecuta linter para todos los archivos md en directorio
+   mdlint 09-paradigms/
    ```
 
+   Para ver los detalles de cada _warning_ puedes usar la opción `-v` (verbose),
+   lo cual mostrará un link al costado de cada _warning_ a la documentación de
+   la regla en cuestión.
+
    ```sh
+   # usando opción "verbose"
    mdlint 09-paradigms -v
    ```
