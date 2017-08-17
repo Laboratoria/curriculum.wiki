@@ -1,5 +1,3 @@
-## FAQ
-
 * Cómo instalo las herramientas de verificación de estilo y estructura?
 
 ```sh

@@ -1,5 +1,3 @@
-# Estructura
-
 La malla curricular está compuesta de cursos. Desde el punto de vista de la
 creación de contenido, cada es un
 [proyecto](https://github.com/Laboratoria/curricula-js/projects) _independiente_.

@@ -1,5 +1,3 @@
-# Estilo editorial
-
 A tener en cuenta a la hora de escribir...
 
 * Tono coloquial (tú en vez de usted)

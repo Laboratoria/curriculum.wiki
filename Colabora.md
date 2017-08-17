@@ -1,5 +1,3 @@
-# Proceso de colaboración para la creación de cursos
-
 En la creación de nuevos cursos para Laboratoria intervienen un mínimo de 2
 personas:
 

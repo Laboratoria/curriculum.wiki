@@ -1,5 +1,3 @@
-# JavaScript
-
 Por ahora hemos [acordado](https://github.com/Laboratoria/curricula-js/issues/11)
 usar las siguientes guías de estilo de JavaScript:
 

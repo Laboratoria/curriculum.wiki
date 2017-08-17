@@ -1,7 +1,6 @@
-# Guía para creación de cursos
-
-Este wiki está dirigido a todxs los contribuidorxs, y en particular a lxs
-coordinadorxs y creadorxs de cursos.
+Este wiki está concebido como una **guía para creación de cursos** y dirigido a
+todxs los contribuidorxs, en particular a lxs coordinadorxs y creadorxs de
+cursos.
 
 ## Convenciones
 

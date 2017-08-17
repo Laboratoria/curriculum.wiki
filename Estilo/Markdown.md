@@ -1,5 +1,3 @@
-# Markdown
-
 [Markdown](https://daringfireball.net/projects/markdown/syntax), en particular
 [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/)
 es el formato más común en la currícula. Si no estás familiarizada con Markdown,

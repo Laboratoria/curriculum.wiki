@@ -1,5 +1,3 @@
-# Estilo
-
 Para facilitar el proceso de _code review_ y colaboración en general, creemos
 que es esencial seguir una guía de estilos clara, que dé consistencia a la
 malla en general.
@@ -17,7 +15,7 @@ es importante](https://www.smashingmagazine.com/2012/10/why-coding-style-matters
 
 Las guías de estilo se dividen en:
 
-* [Estilo editorial](Editorial)
+* [Estilo editorial](Estilo-Editorial)
 * [Configuración de editor de texto](Editor)
 * [Markdown](Markdown)
 * [JavaScript](JavaScript)

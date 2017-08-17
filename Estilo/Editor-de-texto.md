@@ -1,5 +1,3 @@
-# Editor de texto
-
 La mayoría del contenido (pero no todo) se desarrolla en archivos de texto
 plano. Para manejar archivos de texto (`.md`, `.js`, `.html`, ...) vas a
 necesitar un editor de texto. Puedes usar tu editor favorito, y si todavía no
