@@ -17,7 +17,7 @@ es importante](https://www.smashingmagazine.com/2012/10/why-coding-style-matters
 
 Las guías de estilo se dividen en:
 
-* [Estilo editorial](Editorial.md)
-* [Configuración de editor de texto](Editor.md)
-* [Markdown](Markdown.md)
-* [JavaScript](JavaScript.md)
+* [Estilo editorial](Editorial)
+* [Configuración de editor de texto](Editor)
+* [Markdown](Markdown)
+* [JavaScript](JavaScript)
