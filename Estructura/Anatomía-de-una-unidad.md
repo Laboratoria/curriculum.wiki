@@ -1,5 +1,3 @@
-## Anatomía de una _unidad_
-
 Estructura de archivos:
 
 ```text
@@ -43,5 +41,3 @@ otros soprtes, embebidos o como vínculos externos.
 #### `guiado`
 
 #### `ritmo-propio`
-
-## Manejo de archivos binarios

@@ -1,5 +1,3 @@
-# Anatomía de un curso
-
 Cada curso se desarrolla en una carpeta y branch (rama) separada como queda
 establecido en el [proceso de colaboración](Colabora).
 

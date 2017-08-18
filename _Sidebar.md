@@ -7,4 +7,6 @@
   - [Markdown](Markdown)
   - [JavaScript](JavaScript)
 * [Estructura y formato](Estructura)
+  - [Anatomía de un curso](Anatomía-de-un-curso)
+  - [Anatomía de una unidad](Anatomía-de-una-unidad)
 * [Preguntas frecuentes](FAQ)

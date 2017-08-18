@@ -1,0 +1,1 @@
+Ver [#114](https://github.com/Laboratoria/curricula-js/issues/114#issuecomment-321457379).
