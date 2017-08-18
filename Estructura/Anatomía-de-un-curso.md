@@ -1,0 +1,81 @@
+# Anatomía de un curso
+
+Cada curso se desarrolla en una carpeta y branch (rama) separada como queda
+establecido en el [proceso de colaboración](Colabora).
+
+Dentro de cada carpeta de curso debe haber un archivo `README.md` con la
+información general del curso.
+
+Estructura de archivos:
+
+```text
+0X-titulo-corto-curso
+├── 01-titulo-corto-unidad/
+├── 02-titulo-corto-unidad/
+├── 03-titulo-corto-unidad/
+└── README.md
+```
+
+Nombres de archivos y carpetas...
+
+### `README.md` principal del _curso_
+
+* Título (`title`)
+* Descripción (`description`)
+* Tags: (`tags`)
+* Público objetivo (`targetAudience`)
+* Requerimientos previos (`dependencies`)
+* Objetivos de aprendizaje (`learningObjectives`)
+* Detalles logísticos (`logistics`)
+* Producto(s) a desarrollar (`product`)
+* Guía de preguntas y conceptos clave (`???`)
+* Syllabus (`syllabus`)
+* Evaluación (`grading`)
+* Contribuidores (`contributors`)
+* Libros (`books`)
+* Benchmarks (`benchmarks`)
+* Referencias (`references`)
+
+#### Título (requerido)
+
+La primera línea del `README.md` de un curso debe contener un `h1` con el título
+completo.
+
+```md
+# 01. Título del curso
+```
+
+#### Descripción (requerido)
+
+La descripcción del curso es un espacio _libre_ que va desde el título hasta
+la lista de `tags` o el heading de oúblico objetivo.
+
+#### Tags (requerido)
+
+...
+
+#### Tags secundarios (opcional)
+
+#### Público objetivo (requerido)
+
+#### Requerimientos previos (requerido)
+
+#### Objetivos de aprendizaje (requerido)
+
+#### Detalles logísticos ???
+
+#### Producto(s)
+
+#### Guía de preguntas y conceptos clave
+
+#### Syllabus
+
+#### Evaluación
+
+#### Contribuidores
+
+#### Libros
+
+#### Benchmarks
+
+#### Referencias
