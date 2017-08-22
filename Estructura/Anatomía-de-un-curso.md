@@ -7,20 +7,24 @@ información general del curso.
 Estructura de archivos:
 
 ```text
-0X-titulo-corto-curso
+00-titulo-corto-curso
 ├── 01-titulo-corto-unidad/
 ├── 02-titulo-corto-unidad/
 ├── 03-titulo-corto-unidad/
 └── README.md
 ```
 
-Nombres de archivos y carpetas...
+Nombres de archivos y carpetas en minúsculas, usando `-` en vez de espacios y
+evitando caracteres especiales.
 
-### `README.md` principal del _curso_
+## `README.md` principal del _curso_
 
 * Título (`title`)
 * Descripción (`description`)
 * Tags: (`tags`)
+
+Secciones:
+
 * Público objetivo (`targetAudience`)
 * Requerimientos previos (`dependencies`)
 * Objetivos de aprendizaje (`learningObjectives`)
@@ -34,46 +38,46 @@ Nombres de archivos y carpetas...
 * Benchmarks (`benchmarks`)
 * Referencias (`references`)
 
-#### Título (requerido)
+### Título (requerido)
 
 La primera línea del `README.md` de un curso debe contener un `h1` con el título
 completo.
 
 ```md
-# 01. Título del curso
+# Título del curso
 ```
 
-#### Descripción (requerido)
+### Descripción (requerido)
 
 La descripcción del curso es un espacio _libre_ que va desde el título hasta
-la lista de `tags` o el heading de oúblico objetivo.
+la lista de `tags` o el heading de público objetivo.
 
-#### Tags (requerido)
+### Tags (requerido)
 
 ...
 
-#### Tags secundarios (opcional)
+### Tags secundarios (opcional)
 
-#### Público objetivo (requerido)
+### Público objetivo (requerido)
 
-#### Requerimientos previos (requerido)
+### Requerimientos previos (requerido)
 
-#### Objetivos de aprendizaje (requerido)
+### Objetivos de aprendizaje (requerido)
 
-#### Detalles logísticos ???
+### Detalles logísticos ???
 
-#### Producto(s)
+### Producto(s)
 
-#### Guía de preguntas y conceptos clave
+### Guía de preguntas y conceptos clave
 
-#### Syllabus
+### Syllabus
 
-#### Evaluación
+### Evaluación
 
-#### Contribuidores
+### Contribuidores
 
-#### Libros
+### Libros
 
-#### Benchmarks
+### Benchmarks
 
-#### Referencias
+### Referencias

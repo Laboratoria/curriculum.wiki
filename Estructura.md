@@ -13,3 +13,4 @@ una serie de **partes** que pueden ser de varios tipos (`lectura`, `seminario`,
 
 * [Anatomía de un curso](Anatomía-de-un-curso)
 * [Anatomía de una unidad](Anatomía-de-una-unidad)
+* [Manejo de archivos binarios](Manejo-de-archivos-binarios)
