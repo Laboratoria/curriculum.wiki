@@ -64,20 +64,18 @@ la lista de `tags` o el heading de público objetivo.
 
 ### Objetivos de aprendizaje (requerido)
 
-### Detalles logísticos ???
+### Producto(s) (requerido)
 
-### Producto(s)
+### Guía de preguntas y conceptos clave (opcional)
 
-### Guía de preguntas y conceptos clave
+### Syllabus (requerido)
 
-### Syllabus
+### Evaluación (requerido)
 
-### Evaluación
+### Contribuidores (requerido)
 
-### Contribuidores
+### Libros (opcional)
 
-### Libros
+### Benchmarks (opcional)
 
-### Benchmarks
-
-### Referencias
+### Referencias (opcional)
