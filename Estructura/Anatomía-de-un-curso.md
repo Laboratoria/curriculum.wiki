@@ -19,6 +19,9 @@ evitando caracteres especiales.
 
 ## `README.md` principal del _curso_
 
+Cada curso empieza por un archivo `README.md`. La mejor manera de familiarizarse
+con la estructura de este archivo es ver [este ejemplo](https://github.com/Laboratoria/curricula-js/blob/master/00-template/README.md).
+
 * Título (`title`)
 * Descripción (`description`)
 * Tags: (`tags`)
@@ -28,9 +31,8 @@ Secciones:
 * Público objetivo (`targetAudience`)
 * Requerimientos previos (`dependencies`)
 * Objetivos de aprendizaje (`learningObjectives`)
-* Detalles logísticos (`logistics`)
 * Producto(s) a desarrollar (`product`)
-* Guía de preguntas y conceptos clave (`???`)
+* Guía de preguntas y conceptos clave (`keyConcepts`)
 * Syllabus (`syllabus`)
 * Evaluación (`grading`)
 * Contribuidores (`contributors`)
