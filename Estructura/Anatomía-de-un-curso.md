@@ -8,9 +8,29 @@ Estructura de archivos:
 
 ```text
 00-titulo-corto-curso
-├── 01-titulo-corto-unidad/
+├── 01-titulo-corto-unidad
+│   ├── 00-opening
+│   │   └── README.md
+│   ├── 01-part-title-1
+│   │   └── README.md
+│   ├── 02-part-title-2
+│   │   └── README.md
+│   ├── 03-example-exercise
+│   │   ├── 01-print-primes
+│   │   │   ├── README.md
+│   │   │   ├── boilerplate
+│   │   │   │   └── printPrimes.js
+│   │   │   ├── solution
+│   │   │   │   └── printPrimes.js
+│   │   │   └── test
+│   │   │       └── printPrimes.spec.js
+│   │   └── README.md
+│   └── 04-closing
+│       └── README.md
 ├── 02-titulo-corto-unidad/
+│   └── ...
 ├── 03-titulo-corto-unidad/
+│   └── ...
 └── README.md
 ```
 
