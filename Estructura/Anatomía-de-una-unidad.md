@@ -48,7 +48,7 @@ body (el cuerpo/contenido)
 
 ### Tipos
 
-#### `seminario/seminar`
+#### `seminario/seminar` (deprecated/legacy)
 
 Un seminario es lo más parecido a una clase presencial tradicional. Los
 seminarios son _guiados_ por unx o más instructorxs.
@@ -69,7 +69,7 @@ Los cuestionarios a corto plazo se manejarán como links a Google Forms. Más
 adelante se implementará una manera más apropiada para poder incluir en nuestro
 LMS.
 
-#### `taller/workshop`
+#### `taller/workshop` (deprecated/legacy)
 
 Los talleres (o workshops) son sesiones guiadas o no guiadas (self-paced)
 durante las cuales las alumnas realizan una actividad prolongada, como
@@ -81,7 +81,7 @@ talleres normalmente se cierra con una demo o presentación.
 Cualquiera de los _tipos_ de contenido anteriores pueden darse (o proponerse) en
 dos formatos:
 
-#### `guiado/guided`
+#### `guiado/guided` (deprecated/legacy)
 
 Los contenidos guiados son aquellos donde la _clase_ es dirigida por unx o más
 instructorxs. Los seminarios son siempre guiados, mientras que los talleres,
