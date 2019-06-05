@@ -7,6 +7,7 @@
   - [Markdown](Markdown)
   - [JavaScript](JavaScript)
 * [Estructura y formato](Estructura)
+  - [Anatomía de un proyecto](Anatomía-de-un-proyecto)
   - [Anatomía de un curso](Anatomía-de-un-curso)
   - [Anatomía de una unidad](Anatomía-de-una-unidad)
   - [Manejo de archivos binarios](Manejo-de-archivos-binarios)
