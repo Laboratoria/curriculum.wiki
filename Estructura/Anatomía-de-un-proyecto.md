@@ -8,8 +8,14 @@
 
 ## `README.md`
 
+Lo mejor es ver un par de ejemplos como
+[`cipher`](../tree/master/projects/01-cipher) o
+[`burger-queen`](../tree/master/projects/04-burger-queen).
+
 * Debe comenzar con un `<h1>` con el _título_ del proyecto.
 * Justo después del título debe incluir un _índice_ (TOC).
+* El índice debería incluir solo un nivel del árbol, a menos de que haya un
+  motivo especial que lo justifique.
 * Inmediatamente después cerramos el índice con un `<hr />`.
 
 Ejemplo de título y TOC:
@@ -30,7 +36,13 @@ Ejemplo de título y TOC:
 ***
 ```
 
-### Secciones obligatorias
+### Secciones
+
+Cada sección (obligatoria o no) comienza con un `<h2>` con el título de la
+sección. Para facilitar la navegación y conversación sobre los proyectos usamos
+un prefijo numérico (como lista numerada).
+
+#### Secciones obligatorias
 
 * 1. Preámbulo
 * 2. Resumen del proyecto
@@ -160,7 +172,7 @@ Blah blah blah...
 Blah blah blah...
 ```
 
-### Secciones opcionales
+#### Secciones opcionales
 
 * Hacker edition
 * Consideraciones técnicas (más detalles técnicos :see_no_evil:)
