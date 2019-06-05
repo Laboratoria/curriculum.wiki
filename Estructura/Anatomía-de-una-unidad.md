@@ -4,7 +4,7 @@ de **cierre**.
 Estructura de archivos:
 
 ```text
-0X-titulo-corto-curso               # curso
+0X-topic-slug                       # tópico
 ├── 01-titulo-corto-unidad/         # unidad
 │   ├── 00-apertura                 # parte
 │   |   └── README.md

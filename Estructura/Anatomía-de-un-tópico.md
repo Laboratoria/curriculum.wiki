@@ -1,14 +1,11 @@
-Cada curso se desarrolla en una carpeta y branch (rama) separada como queda
-establecido en el [proceso de colaboración](Colabora).
-
-Dentro de cada carpeta de curso debe haber un archivo `README.md` con la
-información general del curso.
+Dentro de cada carpeta de _tópico_ debe haber un archivo `README.md` con la
+información general del tópico.
 
 Estructura de archivos:
 
 ```text
-00-titulo-corto-curso
-├── 01-titulo-corto-unidad
+00-topic-slug
+├── 01-unit-slug
 │   ├── 00-opening
 │   │   └── README.md
 │   ├── 01-part-title-1
@@ -27,9 +24,9 @@ Estructura de archivos:
 │   │   └── README.md
 │   └── 04-closing
 │       └── README.md
-├── 02-titulo-corto-unidad/
+├── 02-unit-slug/
 │   └── ...
-├── 03-titulo-corto-unidad/
+├── 03-unit-slug/
 │   └── ...
 └── README.md
 ```
@@ -37,9 +34,9 @@ Estructura de archivos:
 Nombres de archivos y carpetas en minúsculas, usando `-` en vez de espacios y
 evitando caracteres especiales.
 
-## `README.md` principal del _curso_
+## `README.md` principal del _tópico_
 
-Cada curso empieza por un archivo `README.md`. La mejor manera de familiarizarse
+Cada tópico empieza por un archivo `README.md`. La mejor manera de familiarizarse
 con la estructura de este archivo es ver [este ejemplo](https://github.com/Laboratoria/curricula-js/blob/master/00-template/README.md).
 
 * Título (`title`)
@@ -62,16 +59,16 @@ Secciones:
 
 ### Título (requerido)
 
-La primera línea del `README.md` de un curso debe contener un `h1` con el título
+La primera línea del `README.md` de un tópico debe contener un `h1` con el título
 completo.
 
 ```md
-# Título del curso
+# Título del tópico
 ```
 
 ### Descripción (requerido)
 
-La descripcción del curso es un espacio _libre_ que va desde el título hasta
+La descripcción del tópico es un espacio _libre_ que va desde el título hasta
 la lista de `tags` o el heading de público objetivo.
 
 ### Tags (requerido)
