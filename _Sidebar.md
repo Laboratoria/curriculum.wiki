@@ -8,7 +8,7 @@
   - [JavaScript](JavaScript)
 * [Estructura y formato](Estructura)
   - [Anatomía de un proyecto](Anatomía-de-un-proyecto)
-  - [Anatomía de un curso](Anatomía-de-un-curso)
+  - [Anatomía de un tópico](Anatomía-de-un-tópico)
   - [Anatomía de una unidad](Anatomía-de-una-unidad)
   - [Manejo de archivos binarios](Manejo-de-archivos-binarios)
 * [Preguntas frecuentes](FAQ)
