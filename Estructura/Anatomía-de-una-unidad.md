@@ -1,5 +1,5 @@
-Toda unidad debe empezar con un `seminario` de **apertura** y terminar con uno
-de **cierre**.
+Recomendamos que cada unidad empiece con una _lectura_ de **apertura** y termine
+con una de **cierre**.
 
 Estructura de archivos:
 
