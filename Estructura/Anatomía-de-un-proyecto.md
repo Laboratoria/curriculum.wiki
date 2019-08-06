@@ -17,6 +17,8 @@ Lo mejor es ver un par de ejemplos como
 * El índice debería incluir solo un nivel del árbol, a menos de que haya un
   motivo especial que lo justifique.
 * Inmediatamente después cerramos el índice con un `<hr />`.
+* El índice no debe listarse a sí mismo. No hay necesidad de incluir el índice como primer elemento del índice.
+* Los elementos del indice estarán numerados. Esto hace más fácil digerir y manejar la información del proyecto.
 
 Ejemplo de título y TOC:
 
