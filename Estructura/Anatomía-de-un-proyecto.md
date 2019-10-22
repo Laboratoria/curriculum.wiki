@@ -51,8 +51,7 @@ un prefijo numérico (como lista numerada).
 * 3. Objetivos de aprendizaje
 * 4. Consideraciones generales
 * 5. Criterios de aceptación mínimos del proyecto
-* 6. Evaluación
-* 7. Pistas, tips y lecturas complementarias
+* 6. Pistas, tips y lecturas complementarias
 
 Ejemplo de secciones:
 
