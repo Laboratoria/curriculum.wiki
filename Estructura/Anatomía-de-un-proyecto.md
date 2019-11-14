@@ -32,8 +32,7 @@ Ejemplo de título y TOC:
 * [3. Objetivos de aprendizaje](#3-objetivos-de-aprendizaje)
 * [4. Consideraciones generales](#4-consideraciones-generales)
 * [5. Criterios de aceptación mínimos del proyecto](#5-criterios-de-aceptación-mínimos-del-proyecto)
-* [6. Evaluación](#6-evaluación)
-* [7. Pistas, tips y lecturas complementarias](#7-pistas-tips-y-lecturas-complementarias)
+* [6. Pistas, tips y lecturas complementarias](#6-pistas-tips-y-lecturas-complementarias)
 
 ***
 ```
@@ -104,65 +103,7 @@ Lo acordado que debe ocurrir para decir que la historia está terminada.
 
 ***
 
-## 6. Evaluación
-
-NOTA: Esta sección incluye una lista de habilidades que se podrán tener en
-cuenta a la hora de evaluar el proyecto. Los niveles esperados son _sugerencias_
-así como _guías_ en el diseño curricular, pero no reglas absolutas.
-
-Te aconsejamos revisar [nuestra rúbrica](https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vRktPN4ilZtkRN5tUb3DVhgeihwlzk63_-JI3moA-bXpKDbHDioAK2H3qbrwWNb0Ql4wX22Tgv7-PDv/pubhtml)
-para ver la descripción detallada de cada _habilidad_ y cada _nivel_. Te
-recomendamos también que trates de aplicarte la rúbrica a tí misma y/o a los
-proyectos de tus compañeras a lo largo del Bootcamp para ir viendo tu evolución.
-
-### Habilidades Blandas
-
-| Habilidad                                       | Nivel esperado |
-|-------------------------------------------------|----------------|
-| Planificación, organización y manejo del tiempo | ?              |
-| Autoaprendizaje                                 | ?              |
-| Presentaciones                                  | ?              |
-| Adaptabilidad                                   | ?              |
-| Solución de problemas                           | ?              |
-| Trabajo en equipo                               | ?              |
-| Responsabilidad                                 | ?              |
-| Dar y recibir feedback                          | ?              |
-| Comunicación eficaz                             | ?              |
-
-### Habilidades Técnicas, Front-end
-
-| Habilidad              | Nivel esperado |
-|------------------------|----------------|
-| **Computer Science**                    |
-| Lógica                 | ?              |
-| Arquitectura           | ?              |
-| **Source Control Management**           |
-| Git                    | ?              |
-| GitHub                 | ?              |
-| **JavaScript**                          |
-| Estilo                 | ?              |
-| Nomenclatura/semántica | ?              |
-| Funciones/modularidad  | ?              |
-| Estructuras de datos   | ?              |
-| Tests                  | ?              |
-| **HTML**                                |
-| Validación             | ?              |
-| Estilo                 | ?              |
-| Semántica              | ?              |
-| **CSS**                                 |
-| DRY                    | ?              |
-| Responsive             | ?              |
-
-### Habilidades Técnicas, UX
-
-| Habilidad                                         | Nivel esperado |
-|---------------------------------------------------|----------------|
-| User Centricity (_Diseño Centrado en el Usuario_) | ?              |
-| **Diseño Visual (_Visual Design_)**               | ?              |
-
-***
-
-## 7. Pistas, tips y lecturas complementarias
+## 6. Pistas, tips y lecturas complementarias
 
 ### Primeros pasos
 
