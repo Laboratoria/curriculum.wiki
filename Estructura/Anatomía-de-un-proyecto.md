@@ -67,7 +67,11 @@ Blah blah blah...
 
 ## 3. Objetivos de aprendizaje
 
-Blah blah blah...
+Se debe listar en forma de checkboxes ej: `[ ] objetivo 1` los OAs disponibles en
+este proyecto, estos OAs deben de seguir la nomenclatura y categoría del [repositorio
+de OAs](https://docs.google.com/spreadsheets/d/1iMipHxaYhJxTvDysCcfE42P_Wa-sowFqMM2XJbbcEBM/edit#gid=860874863)
+
+Si se desea agregar nuevos OAs, primero deberían de agregarse al repositorio con posterior discusión.
 
 Tópicos: _react_, _angular_, _vue_, _pwa_, _offline-first_, _service-worker_.
 
