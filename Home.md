@@ -1,7 +1,6 @@
 Este wiki está concebido como una **guía para creación de contenido**
 ([_proyectos_](../tree/master/projects) y [_tópicos_](../tree/master/topics))
-para el Bootcamp de Laboratoria, y está dirigido a todxs lxs contribuidorxs, en
-particular a lxs coordinadorxs y creadorxs de contenido.
+para el Bootcamp de Laboratoria.
 
 ## Convenciones
 

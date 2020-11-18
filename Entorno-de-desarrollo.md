@@ -5,11 +5,6 @@
 * git
 * GitHub
 * node/npm
-* yarn
-* Laboratoria/mdlint
-* Laboratoria/course-parser
-* mocha
-* sinon
 
 ## 1. Haz un fork de este repo
 
@@ -19,13 +14,11 @@
 
 ```sh
 # haz un clon de tu fork
-git clone git@github.com:<your-username>/curricula-js.git
+git clone git@github.com:<your-username>/bootcamp.git
 # entra en la carpeta...
-cd curricula-js
+cd bootcamp
 # instala dependencias
-yarn install
+npm install
 # ejecuta linters, validación de course-parser y tests
-yarn test
+npm test
 ```
-
-LMS...

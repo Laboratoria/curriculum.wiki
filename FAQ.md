@@ -8,7 +8,7 @@ npm install
 
 ```sh
 # si todavía no has añadido este repo como `remote` lo puedes añadir así
-git remote add upstream git@github.com:Laboratoria/curricula-js.git
+git remote add upstream git@github.com:Laboratoria/bootcamp.git
 # asegúrate de estar en `master`
 git checkout master
 # descarga cambios...

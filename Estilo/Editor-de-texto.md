@@ -1,16 +1,15 @@
 La mayoría del contenido (pero no todo) se desarrolla en archivos de texto
 plano. Para manejar archivos de texto (`.md`, `.js`, `.html`, ...) vas a
 necesitar un editor de texto. Puedes usar tu editor favorito, y si todavía no
-tienes uno te recomendamos [Atom](https://atom.io/).
+tienes uno te recomendamos [VS Code](https://code.visualstudio.com/).
 
 Para definir y mantener convenciones de uso de espacios y otras características
 configurables en un editor de texto el repo incluye un archivo
-[`.editorconfig`](https://github.com/Laboratoria/curricula-js/blob/master/.editorconfig),
+[`.editorconfig`](https://github.com/Laboratoria/bootcamp/blob/master/.editorconfig),
 que es un estándar para manejar este tipo de convenciones. Más info en
 [editorconfig.org](http://editorconfig.org/).
 
-Esta configuración funciona con la mayoría de editores populares (si usas Atom
-puedes instalar el plugin recomendado con el comando `apm install editorconfig`).
+Esta configuración funciona con la mayoría de editores populares.
 
 En resumen, las convenciones son:
 

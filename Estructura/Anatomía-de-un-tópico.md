@@ -37,7 +37,7 @@ evitando caracteres especiales.
 ## `README.md` principal del _tópico_
 
 Cada tópico empieza por un archivo `README.md`. La mejor manera de familiarizarse
-con la estructura de este archivo es ver [este ejemplo](https://github.com/Laboratoria/curricula-js/blob/master/00-template/README.md).
+con la estructura de este archivo es ver [este ejemplo](https://github.com/Laboratoria/bootcamp/blob/master/00-template/README.md).
 
 * Título (`title`)
 * Descripción (`description`)

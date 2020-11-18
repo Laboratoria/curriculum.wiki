@@ -1,4 +1,4 @@
-* [Home](https://github.com/Laboratoria/curricula-js/wiki)
+* [Home](https://github.com/Laboratoria/bootcamp/wiki)
 * [Proceso de colaboración](Colabora)
 * [Herramientas de desarrollo](Entorno-de-desarrollo)
 * [Guías de estilo](Estilo)
