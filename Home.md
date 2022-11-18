@@ -24,7 +24,7 @@ así que no dudes en proponer mejoras o cambios. Por ahora las hemos agrupado en
 
 El planteamiento general del desarrollo de la currícula se basa intencionalmente
 en el modelo de desarrollo de software libre y apunta a aprovechar sus bondades.
-Si no tienes un perfil técnico y todo esto te suena a chino, no te preocupes,
+Si no tienes un perfil técnico y todo esto te suena raro, no te preocupes,
 la comunidad está acá para ayudar y guiar.
 
 _\* Dependiendo de la naturaleza del contenido, se decidirán los detalles
